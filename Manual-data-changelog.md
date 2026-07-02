@@ -1,0 +1,8 @@
+This page is a record of manual executions run against each instance. Someday these sorts of things could go into an async task runner, which would keep a log of everything, but for now, this is a way to make sure we know what manual mutations happened to the data and when.
+
+## Caltech
+
+| Date | Command run | Notes |
+|------|-------------|-------|
+
+## UMN
