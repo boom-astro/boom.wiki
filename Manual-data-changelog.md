@@ -4,5 +4,6 @@ This page is a record of manual executions run against each instance. Someday th
 
 | Date | Command run | Notes |
 |------|-------------|-------|
+| 2026-07-27 | `./enrich_reprocess ztf --config config.yaml --input-queue ZTF_alerts_enrichment_reprocess` | Run exec'd into the ZTF scheduler Docker container in a tmux session. |
 
 ## UMN
