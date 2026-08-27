@@ -1,5 +1,3 @@
-# Adding a Catalog
-
 [boom-catalogs](https://github.com/boom-astro/boom-catalogs) is a companion repo. Its job is to take catalogs (e.g. LSDR10, PanSTARRS, AllWISE) and load them into the MongoDB database, so alerts can be crossmatched against them. Getting a catalog in place always happens in two separate steps: first a Python script **downloads** the raw catalog files (FITS, CSV, or Parquet) to disk, then a Rust binary **ingests** those files into MongoDB. This page walks through both, plus how to extend the pipeline to support a catalog it doesn't already handle.
 
 ## Before you start: environment variables
