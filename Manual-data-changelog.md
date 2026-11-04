@@ -1,1 +1,1 @@
-Data changes are now part of BOOM. You can see them on the Babamul app's admin section.
+Data changes are now tracked inside BOOM, so manual external mutations to the database can be avoided. You can see them on the Babamul app's admin section.
